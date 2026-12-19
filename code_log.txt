@@ -1,0 +1,14 @@
+2026-Dec-18-18:32:39 : Preliminaries complete. Initiating ETL process
+2026-Dec-18-18:32:45 : Data extraction complete. Initiating Transformation process
+2026-Dec-18-18:32:45 : Data transformation complete. Initiating Loading process
+2026-Dec-18-18:32:45 : Data saved to CSV file
+2026-Dec-18-18:32:45 : SQL Connection initiated
+2026-Dec-18-18:32:45 : Data loaded to Database as a table. Executing queries
+2026-Dec-18-18:32:45 : Process Complete
+2026-Dec-18-18:38:56 : Preliminaries complete. Initiating ETL process
+2026-Dec-18-18:39:03 : Data extraction complete. Initiating Transformation process
+2026-Dec-18-18:39:03 : Data transformation complete. Initiating Loading process
+2026-Dec-18-18:39:03 : Data saved to CSV file
+2026-Dec-18-18:39:03 : SQL Connection initiated
+2026-Dec-18-18:39:03 : Data loaded to Database as a table. Executing queries
+2026-Dec-18-18:39:03 : Process Complete
